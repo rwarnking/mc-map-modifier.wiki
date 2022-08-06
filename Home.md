@@ -33,7 +33,7 @@ either by using simple stone blocks or using a replacement map.
   As can be seen most of the holes where removed, only those of bigger size are still present.
   </p>
   <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_airp_before.png" alt="Air pockets before" width="45%" />
-  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_airp_after.png" alt="Air pockets before" width="45%" />
+  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_airp_after.png" alt="Air pockets after" width="45%" />
 </p>
 
 ## Remove water blocks
@@ -51,8 +51,8 @@ Using this modifier allows to remove these misplaced blocks, replacing them with
 
   As can be seen some of the structures were removed.
   </p>
-  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_waterb_before.png" alt="Air pockets before" width="45%" />
-  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_waterb_after.png" alt="Air pockets before" width="45%" />
+  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_waterb_before.png" alt="Water blocks before" width="45%" />
+  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_waterb_after.png" alt="Water blocks after" width="45%" />
 </p>
 
 ## Replacing blocks
@@ -72,8 +72,8 @@ destroying handmade structures. Due to the neighborhood parameter no blocks are
 replaced that are visible.
 
 <p float="left">
-  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_replb_before.png" alt="Air pockets before" width="45%" />
-  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_replb_after.png" alt="Air pockets before" width="45%" />
+  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_replb_before.png" alt="Block replacement before" width="45%" />
+  <img src="https://github.com/rwarnking/pdf-games/blob/main/docs/images/ex1_replb_after.png" alt="Block replacement before" width="45%" />
 </p>
 
 # Implementation Details
